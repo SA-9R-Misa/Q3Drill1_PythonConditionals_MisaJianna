@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Age Classifier</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            padding: 40px;
+            max-width: 400px;
+            margin: auto;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: rgb(234, 238, 211);
+            box-shadow: 0 0 10px rgba(227, 195, 195, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #36b0be;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #d8bdc6;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ce90b5;
+        }
+
+        p {
+            font-size: 20px;
+            color: rgb(171, 200, 124);
+            margin-top: 10px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        #result {
+            font-weight: bold;
+            color: #c7ae3d;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Age Classifier</h2>
+
+    <p>Enter your age:</p>
+    <input id="age" type="number">
+
+    <button py-click="classify_age">Classify Age</button>
+
+    <p>Result: <span id="result"></span></p>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
